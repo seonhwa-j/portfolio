@@ -38,7 +38,7 @@ export const skillGroups: { group: string; items: Skill[] }[] = [
   { group: 'AI · 테스트', items: [
     { name: 'Claude 코딩 에이전트', icon: siClaude }, { name: 'Vitest', icon: siVitest },
     { name: 'Puppeteer', icon: siPuppeteer }, { name: 'Chart.js', icon: siChartdotjs },
-    { name: '망분리 환경 AI 작업 흐름 설계' },
+    { name: 'AI 에이전트 workflow 설계' },
   ] },
 ];
 
@@ -84,7 +84,6 @@ export const steps = [
 ];
 
 export const aiRows = [
-  { title: '망분리에서도 쓰는 흐름', desc: '외부망에서 AI로 고친 결과를 브랜치별 rsync 스크립트로 내부망 작업 브랜치에 반영해요.' },
-  { title: '규칙은 문서로', desc: 'HIG·Material 3·WCAG 2.2를 근거로 UX 규칙 문서를 만들어 AI 결과물의 기준으로 써요.' },
-  { title: '결과는 직접 검증', desc: '개인 프로젝트 해죠에서 실제 게시글 32건 정답 비교 테스트와 모바일 화면 캡처 검수를 돌려요.' },
+  { title: '프로젝트 규칙 그대로', desc: '프로젝트의 코딩 컨벤션과 디자인 시스템 규칙을 AI 작업 기준으로 그대로 가져다 써요. 그래서 결과물이 팀 기준에서 벗어나지 않아요.' },
+  { title: '결과는 직접 검증', desc: 'AI가 만든 결과물은 테스트 코드와 실제 기기 화면 검수로 직접 확인한 뒤에 반영해요.' },
 ];
