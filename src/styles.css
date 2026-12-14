@@ -44,8 +44,16 @@ button { font: inherit; color: inherit; }
 .nav a { font-size: 14px; text-decoration: none; position: relative; }
 .nav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -2px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform 0.35s var(--ease); }
 .nav a:hover::after { transform: scaleX(1); transform-origin: left; }
-.menu-btn { display: none; min-height: 44px; min-width: 44px; padding: 0 4px; background: none; border: 0; font-size: 14px; cursor: pointer; }
-.mnav { display: none; }
+.burger { display: none; position: relative; width: 44px; height: 44px; margin-right: -10px; padding: 0; background: none; border: 0; cursor: pointer; }
+.burger span { position: absolute; left: 11px; width: 22px; height: 1.5px; border-radius: 2px; background: var(--ink); transition: transform 0.45s var(--ease), opacity 0.25s, top 0.45s var(--ease); }
+.burger span:nth-child(1) { top: 15px; }
+.burger span:nth-child(2) { top: 21.25px; }
+.burger span:nth-child(3) { top: 27.5px; }
+.is-open .burger span:nth-child(1) { top: 21.25px; transform: rotate(45deg); }
+.is-open .burger span:nth-child(2) { opacity: 0; transform: scaleX(0.2); }
+.is-open .burger span:nth-child(3) { top: 21.25px; transform: rotate(-45deg); }
+.mnav, .dim { display: none; }
+
 
 /* hero */
 .hero { padding-top: 72px; }
@@ -145,9 +153,15 @@ button { font: inherit; color: inherit; }
   .wrap { padding: 0 20px; }
   .section { padding-top: 112px; }
   .nav { display: none; }
-  .menu-btn { display: inline-flex; align-items: center; }
-  .mnav.is-open { display: flex; flex-direction: column; padding: 8px 20px 20px; border-bottom: 1px solid var(--line); }
-  .mnav a { display: flex; align-items: center; min-height: 48px; font-size: 18px; font-weight: 300; text-decoration: none; border-bottom: 1px solid var(--line); }
+  .burger { display: block; }
+  .header__in { position: relative; z-index: 2; background: inherit; }
+  .header.is-open { background: var(--bg); backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .mnav { display: flex; flex-direction: column; position: absolute; left: 0; right: 0; top: 100%; z-index: 2; padding: 4px 20px 24px; background: var(--bg); border-bottom: 1px solid var(--line); clip-path: inset(0 0 100% 0); visibility: hidden; transition: clip-path 0.5s var(--ease), visibility 0s 0.5s; }
+  .is-open .mnav { clip-path: inset(0 0 0 0); visibility: visible; transition: clip-path 0.5s var(--ease), visibility 0s; }
+  .mnav a { display: flex; align-items: center; min-height: 52px; font-size: 20px; font-weight: 300; text-decoration: none; border-bottom: 1px solid var(--line); opacity: 0; transform: translateY(-8px); transition: opacity 0.4s var(--ease), transform 0.4s var(--ease); }
+  .is-open .mnav a { opacity: 1; transform: none; }
+  .dim { display: block; position: fixed; inset: 0; touch-action: none; z-index: 1; background: rgba(20, 20, 20, 0.45); opacity: 0; pointer-events: none; transition: opacity 0.4s var(--ease); }
+  .is-open .dim { opacity: 1; pointer-events: auto; }
   .hero { padding-top: 40px; }
   .hero__grid, .two { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .hero__grid { margin-top: 48px; }

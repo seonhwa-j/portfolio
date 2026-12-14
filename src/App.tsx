@@ -31,28 +31,42 @@ function Header() {
   const links = [
     ['#about', '소개'], ['#skills', '기술'], ['#work', '프로젝트'], ['#how', '일하는 방식'], ['#ai', 'AI'], ['#contact', '연락하기'],
   ];
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
+    const mq = window.matchMedia('(min-width: 761px)');
+    const onMq = () => { if (mq.matches) setOpen(false); };
+    document.addEventListener('keydown', onKey);
+    mq.addEventListener('change', onMq);
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      mq.removeEventListener('change', onMq);
+    };
+  }, [open]);
   return (
-    <header className="header">
+    <header className={`header${open ? ' is-open' : ''}`}>
       <div className="wrap header__in">
         <a className="en header__name" href="#top">Jeong Seonhwa</a>
         <nav className="nav" aria-label="주요 메뉴">
           {links.map(([href, label]) => <a key={href} href={href}>{label}</a>)}
         </nav>
         <button
-          className="menu-btn"
+          className="burger"
           type="button"
+          aria-label={open ? '메뉴 닫기' : '메뉴 열기'}
           aria-expanded={open}
           aria-controls="mobile-menu"
           onClick={() => setOpen((v) => !v)}
         >
-          {open ? '닫기' : '메뉴'}
+          <span aria-hidden="true" /><span aria-hidden="true" /><span aria-hidden="true" />
         </button>
       </div>
-      <nav id="mobile-menu" className={`mnav${open ? ' is-open' : ''}`} aria-label="모바일 메뉴" hidden={!open}>
-        {links.map(([href, label]) => (
-          <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>
+      <nav id="mobile-menu" className="mnav" aria-label="모바일 메뉴" inert={!open}>
+        {links.map(([href, label], i) => (
+          <a key={href} href={href} style={{ transitionDelay: open ? `${80 + i * 40}ms` : '0ms' }} onClick={() => setOpen(false)}>{label}</a>
         ))}
       </nav>
+      <div className="dim" aria-hidden="true" onClick={() => setOpen(false)} />
     </header>
   );
 }
