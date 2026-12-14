@@ -227,7 +227,7 @@ function How() {
     <section className="wrap section two" id="how">
       <div data-reveal>
         <h2 className="h-big">일하는 방식</h2>
-        <p className="body-s">아프리카TV에서 8년 동안 정규직으로 서비스를 운영하며 익힌 습관 그대로, 맡은 화면은 오픈 이후까지 책임집니다.</p>
+        <p className="body-s">한 서비스를 8년 동안 운영하며 기능 추가부터 레거시 정리까지 화면이 쌓이고 바뀌는 과정을 끝까지 겪어 봤어요. 그래서 처음부터 유지보수하기 쉬운 구조로 만들고, 맡은 화면은 오픈 이후까지 책임져요.</p>
       </div>
       <ul className="acclist" data-reveal>
         {steps.map((s, i) => <AccItem key={s.title} n={i + 1} title={s.title} desc={s.desc} />)}
