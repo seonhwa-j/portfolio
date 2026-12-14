@@ -43,36 +43,36 @@ export const skillGroups: { group: string; items: Skill[] }[] = [
 ];
 
 export const featured = [
-  { title: '신한투자증권 슈퍼SOL 증권메뉴', now: true, sub: '퍼블리싱 PL · Vue3 · Vite · TypeScript · Solid 2.0 디자인시스템 · 바인소프트', yr: '/26' },
-  { title: '케이카 C2C 구축', sub: '주요 화면 퍼블리싱 · Vue 컴포넌트 · 엠투엠글로벌', yr: '/25' },
-  { title: '삼성화재 책무 시스템 리뉴얼', sub: '사내 모니터링 시스템 화면 개발 · 아이티피엠', yr: '/25' },
-  { title: '삼성화재 모니모 앱·웹 리뉴얼', sub: '디자인 가이드 정합성 · 기존 코드 개선 · 플립', yr: '/24' },
-  { title: '하나생명 변액보험 계약관리', sub: '스마트 계약관리 서비스 구축 · 퓨즈', yr: '/23' },
-  { title: 'KB 개인정보보호 통합관리', sub: '관리 시스템 리뉴얼 · 프로엔', yr: '/22' },
-  { title: 'BMW MyFinCar 2차 구축', sub: '대출·계약 화면 퍼블리싱 · 퓨즈', yr: '/21' },
+  { title: '신한투자증권 슈퍼SOL 증권메뉴', now: true, sub: '퍼블리싱 PL · Vue3 · Vite · TypeScript · Solid 2.0 디자인시스템', yr: '/26' },
+  { title: '케이카 C2C 구축', sub: '주요 화면 퍼블리싱 · Vue 컴포넌트', yr: '/25' },
+  { title: '삼성화재 책무 시스템 리뉴얼', sub: '사내 모니터링 시스템 화면 개발', yr: '/25' },
+  { title: '삼성화재 모니모 앱·웹 리뉴얼', sub: '디자인 가이드 정합성 · 기존 코드 개선', yr: '/24' },
+  { title: '하나생명 변액보험 계약관리', sub: '스마트 계약관리 서비스 구축', yr: '/23' },
+  { title: 'KB 개인정보보호 통합관리', sub: '관리 시스템 리뉴얼', yr: '/22' },
+  { title: 'BMW MyFinCar 2차 구축', sub: '대출·계약 화면 퍼블리싱', yr: '/21' },
 ];
 
-export type Project = { per: string; title: string; tag?: string; role: string; co: string; tech: string; fin?: boolean };
+export type Project = { per: string; title: string; tag?: string; role: string; tech: string; fin?: boolean };
 export const allProjects: Project[] = [
-  { per: '2026.06 – 2026.12', title: '신한투자증권 슈퍼SOL 증권메뉴 운영·고도화', tag: '진행 중', role: '퍼블리싱 PL', co: '바인소프트', tech: 'Vue3 · Vite · TypeScript · SCSS · pnpm 모노레포 · Solid 2.0 디자인시스템', fin: true },
-  { per: '2026.12 –', title: '해죠 · 밴드 멤버용 웹앱', tag: '개인', role: '기획 · 디자인 · 퍼블리싱 · 프론트', co: '개인', tech: 'Nuxt 3 · TypeScript · BAND Open API' },
-  { per: '2025.11 – 2026.04', title: '케이카 C2C 구축', role: '웹퍼블리셔 · 프론트엔드', co: '엠투엠글로벌', tech: 'Vue2/3 · TypeScript · Element UI' },
-  { per: '2025.06 – 2025.09', title: '삼성화재 책무 시스템 리뉴얼', role: '웹퍼블리셔', co: '아이티피엠', tech: 'HTML · CSS · JavaScript', fin: true },
-  { per: '2024.02 – 2025.03', title: '삼성화재 모니모 앱·웹 리뉴얼', role: '웹퍼블리셔', co: '플립', tech: 'HTML · SCSS · 반응형', fin: true },
-  { per: '2023.09 – 2023.11', title: '파워젠 업무포탈 리뉴얼', role: '프론트엔드 · 퍼블리셔', co: '퓨즈', tech: 'React · Styled-components' },
-  { per: '2023.05 – 2023.08', title: '하나생명 변액보험 스마트 계약관리 서비스 구축', role: '웹퍼블리셔', co: '퓨즈', tech: 'HTML · CSS · Chart.js · 반응형', fin: true },
-  { per: '2022.12 – 2023.03', title: '허비서 렌트카 플랫폼 구축', role: '웹퍼블리셔', co: '디자인나인', tech: 'Vue · HTML · CSS' },
-  { per: '2022.07 – 2022.10', title: 'KB국민은행 개인정보보호 통합관리시스템', role: '웹퍼블리셔', co: '프로엔', tech: 'HTML · SCSS · JavaScript', fin: true },
-  { per: '2022.04 – 2022.07', title: 'KB국민은행 DAM 유지보수 및 테마 변경', role: '웹퍼블리셔', co: '프로엔', tech: 'Vue · SCSS · 차트', fin: true },
-  { per: '2022.02 – 2022.04', title: '에자이 헬피서비스 리뉴얼', role: '웹퍼블리셔', co: '메디네트웍스', tech: 'SCSS · JavaScript · 반응형' },
-  { per: '2022.01 – 2022.02', title: 'KB국민은행 그룹 마이데이터 통합 분석 플랫폼 구축', role: '웹퍼블리셔', co: '상원소프트', tech: 'Vue · SCSS · JavaScript', fin: true },
-  { per: '2021.11 – 2021.12', title: 'KT Skylife Home System 리뉴얼', role: '웹퍼블리셔', co: 'PD Soft', tech: 'Vue · SCSS · JavaScript' },
-  { per: '2021.10 – 2021.12', title: 'SEENARIO 글쓰기 플랫폼 웹앱 구축', role: '웹퍼블리셔', co: 'SEENARIO', tech: 'HTML · SCSS · JavaScript' },
-  { per: '2021.06 – 2021.11', title: 'BMW MyFinCar 2차 구축', role: '웹퍼블리셔', co: '퓨즈', tech: 'HTML · SCSS · JavaScript', fin: true },
-  { per: '2020.12 – 2021.05', title: '한양대 리뉴얼 · 제이에스티나 운영', role: '웹퍼블리셔', co: '퓨즈 · 모노얼라이언스', tech: 'HTML · CSS · JavaScript' },
-  { per: '2020.02 – 2020.09', title: '캐니킷 밀키트 쇼핑몰 구축', role: '웹퍼블리셔', co: '캐니킷', tech: 'SCSS · JavaScript · 반응형' },
-  { per: '2012.02 – 2020.01', title: '아프리카TV · Apro HTS · 샵 구축과 운영', tag: '정규직 8년', role: '웹퍼블리셔', co: '아프리카TV', tech: 'HTML · CSS · jQuery' },
-  { per: '2010.01 – 2012.02', title: '스타벅스 · 베이비페어 등 에이전시 프로젝트', tag: '정규직', role: '웹퍼블리셔', co: '엘루오C&C', tech: 'HTML · CSS · jQuery' },
+  { per: '2026.06 – 2026.12', title: '신한투자증권 슈퍼SOL 증권메뉴 운영·고도화', tag: '진행 중', role: '퍼블리싱 PL', tech: 'Vue3 · Vite · TypeScript · SCSS · pnpm 모노레포 · Solid 2.0 디자인시스템', fin: true },
+  { per: '2026.12 –', title: '해죠 · 밴드 멤버용 웹앱', tag: '개인', role: '기획 · 디자인 · 퍼블리싱 · 프론트', tech: 'Nuxt 3 · TypeScript · BAND Open API' },
+  { per: '2025.11 – 2026.04', title: '케이카 C2C 구축', role: '웹퍼블리셔 · 프론트엔드', tech: 'Vue2/3 · TypeScript · Element UI' },
+  { per: '2025.06 – 2025.09', title: '삼성화재 책무 시스템 리뉴얼', role: '웹퍼블리셔', tech: 'HTML · CSS · JavaScript', fin: true },
+  { per: '2024.02 – 2025.03', title: '삼성화재 모니모 앱·웹 리뉴얼', role: '웹퍼블리셔', tech: 'HTML · SCSS · 반응형', fin: true },
+  { per: '2023.09 – 2023.11', title: '파워젠 업무포탈 리뉴얼', role: '프론트엔드 · 퍼블리셔', tech: 'React · Styled-components' },
+  { per: '2023.05 – 2023.08', title: '하나생명 변액보험 스마트 계약관리 서비스 구축', role: '웹퍼블리셔', tech: 'HTML · CSS · Chart.js · 반응형', fin: true },
+  { per: '2022.12 – 2023.03', title: '허비서 렌트카 플랫폼 구축', role: '웹퍼블리셔', tech: 'Vue · HTML · CSS' },
+  { per: '2022.07 – 2022.10', title: 'KB국민은행 개인정보보호 통합관리시스템', role: '웹퍼블리셔', tech: 'HTML · SCSS · JavaScript', fin: true },
+  { per: '2022.04 – 2022.07', title: 'KB국민은행 DAM 유지보수 및 테마 변경', role: '웹퍼블리셔', tech: 'Vue · SCSS · 차트', fin: true },
+  { per: '2022.02 – 2022.04', title: '에자이 헬피서비스 리뉴얼', role: '웹퍼블리셔', tech: 'SCSS · JavaScript · 반응형' },
+  { per: '2022.01 – 2022.02', title: 'KB국민은행 그룹 마이데이터 통합 분석 플랫폼 구축', role: '웹퍼블리셔', tech: 'Vue · SCSS · JavaScript', fin: true },
+  { per: '2021.11 – 2021.12', title: 'KT Skylife Home System 리뉴얼', role: '웹퍼블리셔', tech: 'Vue · SCSS · JavaScript' },
+  { per: '2021.10 – 2021.12', title: 'SEENARIO 글쓰기 플랫폼 웹앱 구축', role: '웹퍼블리셔', tech: 'HTML · SCSS · JavaScript' },
+  { per: '2021.06 – 2021.11', title: 'BMW MyFinCar 2차 구축', role: '웹퍼블리셔', tech: 'HTML · SCSS · JavaScript', fin: true },
+  { per: '2020.12 – 2021.05', title: '한양대 리뉴얼 · 제이에스티나 운영', role: '웹퍼블리셔', tech: 'HTML · CSS · JavaScript' },
+  { per: '2020.02 – 2020.09', title: '캐니킷 밀키트 쇼핑몰 구축', role: '웹퍼블리셔', tech: 'SCSS · JavaScript · 반응형' },
+  { per: '2012.02 – 2020.01', title: '아프리카TV · Apro HTS · 샵 구축과 운영', tag: '정규직 8년', role: '웹퍼블리셔', tech: 'HTML · CSS · jQuery' },
+  { per: '2010.01 – 2012.02', title: '스타벅스 · 베이비페어 등 에이전시 프로젝트', tag: '정규직', role: '웹퍼블리셔', tech: 'HTML · CSS · jQuery' },
 ];
 
 export const steps = [

@@ -195,14 +195,14 @@ function Work() {
             </div>
           </div>
           <div className="arow ahead" aria-hidden="true">
-            <span>기간</span><span>프로젝트</span><span>역할 · 소속</span><span>기술</span>
+            <span>기간</span><span>프로젝트</span><span>역할</span><span>기술</span>
           </div>
           <ul className="alist">
             {list.map((r) => (
               <li className="arow" key={r.title}>
                 <span className="en aper">{r.per}</span>
                 <span className="atitle">{r.title}{r.tag && <span className="tag">{r.tag}</span>}</span>
-                <span className="ameta">{r.role}<br />{r.co}</span>
+                <span className="ameta">{r.role}</span>
                 <span className="ameta">{r.tech}</span>
               </li>
             ))}
