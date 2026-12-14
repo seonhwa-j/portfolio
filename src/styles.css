@@ -160,6 +160,7 @@ button { font: inherit; color: inherit; }
   .is-open .mnav { clip-path: inset(0 0 0 0); visibility: visible; transition: clip-path 0.5s var(--ease), visibility 0s; }
   .mnav a { display: flex; align-items: center; min-height: 52px; font-size: 20px; font-weight: 300; text-decoration: none; border-bottom: 1px solid var(--line); opacity: 0; transform: translateY(-8px); transition: opacity 0.4s var(--ease), transform 0.4s var(--ease); }
   .is-open .mnav a { opacity: 1; transform: none; }
+  .mnav a:last-child { border-bottom: 0; }
   .dim { display: block; position: fixed; inset: 0; touch-action: none; z-index: 1; background: rgba(20, 20, 20, 0.45); opacity: 0; pointer-events: none; transition: opacity 0.4s var(--ease); }
   .is-open .dim { opacity: 1; pointer-events: auto; }
   .hero { padding-top: 40px; }
