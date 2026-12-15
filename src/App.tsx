@@ -71,12 +71,34 @@ function Header() {
   );
 }
 
+const WORD = 'Publisher'.split('');
+const GLYPHS = '<>/{}=#;:._-[]*';
+
+function useScramble() {
+  const reduce = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const [chars, setChars] = useState(() => WORD.map(ch => (reduce() ? { ch, ok: true } : { ch: GLYPHS[Math.floor(Math.random() * GLYPHS.length)], ok: false })));
+  useEffect(() => {
+    if (reduce()) return;
+    let t = 0;
+    const id = window.setInterval(() => {
+      t++;
+      setChars(WORD.map((ch, i) => (t > 6 + i * 3
+        ? { ch, ok: true }
+        : { ch: GLYPHS[Math.floor(Math.random() * GLYPHS.length)], ok: false })));
+      if (t > 6 + WORD.length * 3) window.clearInterval(id);
+    }, 45);
+    return () => window.clearInterval(id);
+  }, []);
+  return chars;
+}
+
 function Hero() {
+  const chars = useScramble();
   return (
     <section className="wrap hero" id="about">
       <h1 className="en hero__word" aria-label="Publisher">
-        {'Publisher'.split('').map((ch, i) => (
-          <span key={i} aria-hidden="true" style={{ animationDelay: `${i * 45}ms` }}>{ch}</span>
+        {chars.map((c, i) => (
+          <span key={i} aria-hidden="true" className={c.ok ? 'ok' : undefined}>{c.ch}</span>
         ))}
       </h1>
       <div className="hero__grid" data-reveal>
